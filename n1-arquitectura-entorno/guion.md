@@ -72,10 +72,6 @@ a construir vosotros mismos más tarde, sobre un caso ligeramente distinto."
 
 ---
 
-## ☕ Descanso (10 min)
-
----
-
 ## 3. Teoría — arquitectura hexagonal, en 4 ideas (15 min)
 
 Explicar SIN nombrar "hexagonal" al principio:
@@ -102,7 +98,10 @@ bloqueos, no da la solución entera de golpe.
 
 ---
 
-## ☕ Descanso (10 min)
+## ☕ Descanso (20 min)
+
+Único descanso de la sesión, a mitad de las 4h. Avisar de antemano que es el único, para que no
+se alarguen esperando otro más adelante.
 
 ---
 

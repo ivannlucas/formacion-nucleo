@@ -75,10 +75,6 @@ En vivo, el formador:
 
 ---
 
-## ☕ Descanso (10 min)
-
----
-
 ## 3. Ejercicio 1 — validar un CSV sucio (30 min) · dificultad: baja
 
 Ver enunciado: [`ejercicios/enunciados/01-validar-csv.md`](ejercicios/enunciados/01-validar-csv.md)
@@ -97,7 +93,10 @@ Ver enunciado: [`ejercicios/enunciados/01-validar-csv.md`](ejercicios/enunciados
 
 ---
 
-## ☕ Descanso (10 min)
+## ☕ Descanso (20 min)
+
+Único descanso de la sesión, a mitad de las 4h. Avisar de antemano que es el único, para que no
+se alarguen esperando otro más adelante.
 
 ---
 
