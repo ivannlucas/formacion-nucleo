@@ -29,20 +29,19 @@ Principios de todas las sesiones:
 
 ```
 nN-tema/
-├── guion.md              # guion de las 4h con tiempos (teoría/demo/ejercicio/descanso/cierre)
 ├── checklist-previos.md  # qué debe tener instalado/con acceso el becario ANTES de la sesión
-├── material/             # slides, diagramas, plantillas de apoyo
+├── material/             # slides (sin notas del formador), diagramas, plantillas de apoyo
 └── ejercicios/
     └── enunciados/        # lo que ve el becario — esto es TODO lo que hay aquí
 ```
 
-**Nota sobre soluciones**: las soluciones y las notas del formador **no viven en este repo**.
-Una rama no sirve para esconderlas — cualquiera con acceso de lectura al repo puede ver
-cualquier rama (`git fetch` + `git branch -a`). Viven en un repo aparte, privado, al que los
-becarios no tienen acceso: `formacion-nucleo-soluciones` (mismo esquema de carpetas, una por
-sesión). Los becarios entregan su trabajo haciendo **fork** de este repo a su cuenta personal y
-abriendo PR desde ahí hacia el repo principal — así tampoco ven el trabajo de los demás antes de
-tiempo.
+**Nota sobre soluciones**: el guion del formador (`guion.md`, con tiempos y guion hablado), las
+soluciones y las notas del formador **no viven en este repo**. Una rama no sirve para
+esconderlas — cualquiera con acceso de lectura al repo puede ver cualquier rama (`git fetch` +
+`git branch -a`). Viven en un repo aparte, privado, al que los becarios no tienen acceso:
+`formacion-nucleo-soluciones` (mismo esquema de carpetas, una por sesión). Los becarios entregan
+su trabajo haciendo **fork** de este repo a su cuenta personal y abriendo PR desde ahí hacia el
+repo principal — así tampoco ven el trabajo de los demás antes de tiempo.
 
 ## Estado
 
