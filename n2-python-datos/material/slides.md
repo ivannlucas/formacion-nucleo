@@ -2,14 +2,69 @@
 marp: true
 theme: default
 paginate: true
+style: |
+  @import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:ital,wght@0,600;0,700&display=swap');
+
+  section {
+    font-family: 'Source Sans 3', sans-serif;
+    color: #272857;
+  }
+  h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: #292459;
+  }
+  h2 { color: #00617d; }
+  strong { color: #00617d; }
+  em { color: #565ca5; font-style: italic; }
+  a { color: #00617d; }
+  table thead th {
+    background: #292459;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+  }
+  table td, table th { border-color: #d9dce8; }
+  hr { border: none; border-top: 3px solid #fdcc43; }
+  blockquote {
+    border-left: 4px solid #fdcc43;
+    margin-left: 0;
+    padding-left: 20px;
+    color: #565ca5;
+  }
+
+  section::before {
+    content: '';
+    position: absolute;
+    left: 36px;
+    bottom: 20px;
+    width: 92px;
+    height: 26px;
+    background-image: url('assets/main-es-color.svg');
+    background-repeat: no-repeat;
+    background-size: contain;
+    opacity: 0.9;
+  }
+
+  section.title {
+    background: linear-gradient(135deg, #292459 0%, #00617d 100%);
+    color: #ffffff;
+    justify-content: center;
+  }
+  section.title h1, section.title h2 { color: #ffffff; }
+  section.title::before {
+    width: 190px;
+    height: 50px;
+    left: 70px;
+    bottom: 50px;
+    background-image: url('assets/main-es-wh.svg');
+    opacity: 1;
+  }
+  section.title::after { content: none; }
 ---
 
-<!--
-Material de apoyo para N2. Formato Marp. Sigue el guion.md — cada diapositiva
-lleva entre paréntesis a qué bloque corresponde. Los bloques de demo y
-ejercicio se hacen en vivo (terminal/editor compartido), no en estas
-diapositivas.
--->
+
+<!-- _class: title -->
+<!-- _paginate: false -->
 
 # N2 — Python para datos
 ## pandas, Pydantic, estilo de código
@@ -17,8 +72,6 @@ diapositivas.
 Sesión 2 de 5 · 4 horas
 
 ---
-
-<!-- Bloque 0 -->
 
 # ¿Para qué sirve esto?
 
@@ -32,8 +85,6 @@ Hoy construís ese control de calidad.
 
 ---
 
-<!-- Bloque 0 -->
-
 # El caso de hoy: `ml37`
 
 Un modelo real del equipo que vigila el estado de una **prensa de vino** a
@@ -43,16 +94,12 @@ Los datos del curso son inventados, pero los nombres y rangos son reales.
 
 ---
 
-<!-- Bloque 1 -->
-
 # Un CSV no sabe de tipos
 
 Un CSV es texto plano. No distingue "esto es un número" de "esto es texto" —
 **todo son cadenas de texto** hasta que alguien las interpreta.
 
 ---
-
-<!-- Bloque 1 -->
 
 # ¿Qué es "validar"?
 
@@ -65,8 +112,6 @@ Comprobar que un dato cumple lo que esperamos (tipo, rango, formato)
 
 ---
 
-<!-- Bloque 2: demo en vivo, sin slide -->
-
 # 🎥 Demo en vivo
 
 *(sin diapositiva — seguir `guion.md`, bloque 2: modelo Pydantic + el gotcha
@@ -74,15 +119,11 @@ del `NaN`)*
 
 ---
 
-<!-- Bloque 3: ejercicio 1, sin contenido propio -->
-
 # 🛠️ Ejercicio 1 — validar lecturas
 
 Ver `ejercicios/enunciados/01-validar-csv.md`
 
 ---
-
-<!-- Bloque 4 -->
 
 # pandas, lo básico
 
@@ -91,8 +132,6 @@ Ver `ejercicios/enunciados/01-validar-csv.md`
 - Seleccionar y filtrar columnas
 
 ---
-
-<!-- Bloque 4 -->
 
 # `groupby`: separar en montones
 
@@ -106,15 +145,11 @@ pandas ya sabe hacerlo sobre todas las filas a la vez.
 
 ---
 
-<!-- Bloque 5: ejercicio 2, sin contenido propio -->
-
 # 🛠️ Ejercicio 2 — agregación con pandas
 
 Ver `ejercicios/enunciados/02-agregacion-pandas.md`
 
 ---
-
-<!-- Bloque 6 -->
 
 # Estilo de código del equipo
 
@@ -125,8 +160,6 @@ Ver `ejercicios/enunciados/02-agregacion-pandas.md`
 
 ---
 
-<!-- Bloque 7: ejercicio 3, sin contenido propio -->
-
 # 🛠️ Ejercicio 3 — script completo + PR
 
 Ver `ejercicios/enunciados/03-script-completo-pr.md`
@@ -135,11 +168,10 @@ Esta es la evidencia de la sesión.
 
 ---
 
-<!-- Bloque 8 -->
-
 # Cierre
 
 - Revisamos 1-2 PRs en grupo
 - Dudas
 - **N3**: lo de hoy (lint, tests) lo comprobará una máquina sola, en cuanto
   abráis un PR
+
